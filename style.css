@@ -1,0 +1,32 @@
+/* Fonte e alinhamento */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+    background: #f5f5f5;
+}
+
+/* Lista */
+#taskList li {
+    background: white;
+    margin: 5px auto;
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Tarefa marcada como feita */
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Botões de remover */
+button {
+    margin-left: 5px;
+    cursor: pointer;
+}
